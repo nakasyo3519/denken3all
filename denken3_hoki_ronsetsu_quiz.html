@@ -46,6 +46,18 @@
   }
 
   /* ---------- Header ---------- */
+  .back-link{
+    display:inline-flex;
+    align-items:center;
+    gap:5px;
+    font-family:'JetBrains Mono', monospace;
+    font-size:11.5px;
+    color:var(--text-muted);
+    text-decoration:none;
+    margin-bottom:14px;
+    transition:color .15s;
+  }
+  .back-link:hover{ color:var(--copper); }
   header.app-header{
     display:flex;
     align-items:baseline;
@@ -445,6 +457,7 @@
 <body>
 <div class="wrap">
 
+  <a class="back-link" href="index.html">&larr; 科目選択に戻る</a>
   <header class="app-header">
     <div class="brand">
       <span class="eyebrow">DENKEN III &middot; REGULATIONS</span>
