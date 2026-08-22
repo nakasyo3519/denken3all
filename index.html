@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>電験三種 論説問題トレーナー</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg-deep:#0b1622;
+    --bg-panel:#132540;
+    --bg-panel-2:#1a2f4d;
+    --line:#28405f;
+    --copper:#c98a3e;
+    --amber:#e8b54d;
+    --text-primary:#eef1f4;
+    --text-muted:#7e94ac;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0; max-width:100%; overflow-x:hidden;}
+  body{
+    max-width:100%;
+    overflow-x:hidden;
+    overflow-wrap:break-word;
+    word-break:break-word;
+    background:
+      radial-gradient(ellipse 900px 500px at 50% -10%, #1a2e4a 0%, transparent 60%),
+      var(--bg-deep);
+    color:var(--text-primary);
+    font-family:'Noto Sans JP', sans-serif;
+    min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:720px;
+    width:100%;
+    margin:0 auto;
+    padding:40px 20px 60px;
+    box-sizing:border-box;
+  }
+  header{
+    text-align:center;
+    margin-bottom:36px;
+  }
+  .eyebrow{
+    font-family:'JetBrains Mono', monospace;
+    font-size:11px;
+    letter-spacing:0.2em;
+    color:var(--copper);
+    text-transform:uppercase;
+    display:block;
+    margin-bottom:10px;
+  }
+  h1{
+    font-family:'Zen Kaku Gothic New', sans-serif;
+    font-weight:900;
+    font-size:26px;
+    margin:0 0 10px;
+    letter-spacing:0.02em;
+  }
+  .lead{
+    color:var(--text-muted);
+    font-size:13.5px;
+    line-height:1.8;
+    max-width:480px;
+    margin:0 auto;
+  }
+  .cards{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  .card{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    background:var(--bg-panel);
+    border:1px solid var(--line);
+    border-radius:12px;
+    padding:20px;
+    text-decoration:none;
+    color:inherit;
+    transition:border-color .15s, transform .1s;
+  }
+  .card:hover{
+    border-color:var(--copper);
+    transform:translateY(-1px);
+  }
+  .card .num{
+    font-family:'JetBrains Mono', monospace;
+    font-size:22px;
+    font-weight:700;
+    color:var(--copper);
+    width:44px;
+    flex-shrink:0;
+    text-align:center;
+  }
+  .card .body{
+    flex:1;
+    min-width:0;
+  }
+  .card h2{
+    font-family:'Zen Kaku Gothic New', sans-serif;
+    font-size:17px;
+    margin:0 0 4px;
+  }
+  .card p{
+    margin:0;
+    color:var(--text-muted);
+    font-size:12.5px;
+    line-height:1.6;
+  }
+  .card .meta{
+    font-family:'JetBrains Mono', monospace;
+    font-size:11px;
+    color:var(--amber);
+    margin-top:6px;
+    display:block;
+  }
+  .card .arrow{
+    font-size:20px;
+    color:var(--text-muted);
+    flex-shrink:0;
+  }
+  footer{
+    text-align:center;
+    color:var(--text-muted);
+    font-size:11.5px;
+    margin-top:36px;
+    line-height:1.7;
+    opacity:0.7;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="eyebrow">DENKEN III &middot; RONSETSU TRAINER</span>
+    <h1>電験三種 論説問題トレーナー</h1>
+    <p class="lead">平成20年〜令和6年下期（過去20回分）の過去問から、論説問題（計算問題を除く）だけを抽出したクイズアプリです。科目を選んで開始してください。</p>
+  </header>
+
+  <div class="cards">
+    <a class="card" href="denken3_riron_ronsetsu_quiz.html">
+      <div class="num">理論</div>
+      <div class="body">
+        <h2>理論</h2>
+        <p>電磁気・電気回路・電子理論・電気及び電子計測</p>
+        <span class="meta">62問収録（画像付き16問）</span>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+
+    <a class="card" href="denken3_denryoku_ronsetsu_quiz.html">
+      <div class="num">電力</div>
+      <div class="body">
+        <h2>電力</h2>
+        <p>水力・火力・原子力・新エネルギー発電・変電・送電・配電・電気材料</p>
+        <span class="meta">135問収録</span>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+
+    <a class="card" href="denken3_kikai_ronsetsu_quiz.html">
+      <div class="num">機械</div>
+      <div class="body">
+        <h2>機械</h2>
+        <p>直流機・誘導機・同期機・変圧器・パワーエレクトロニクス・情報伝送及び処理など</p>
+        <span class="meta">64問収録（画像付き15問）</span>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+
+    <a class="card" href="denken3_hoki_ronsetsu_quiz.html">
+      <div class="num">法規</div>
+      <div class="body">
+        <h2>法規</h2>
+        <p>電気事業法・電気工事士法・電気設備技術基準・電気施設管理など</p>
+        <span class="meta">56問収録</span>
+      </div>
+      <div class="arrow">→</div>
+    </a>
+  </div>
+
+  <footer>出典：電験三種 過去問（論説問題）。各科目とも問題文・選択肢・正解は過去問そのもの、Point（解説）は独自に書き起こしたものです。</footer>
+</div>
+</body>
+</html>
