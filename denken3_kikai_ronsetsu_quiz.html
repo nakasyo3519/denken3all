@@ -695,6 +695,7 @@
 
   // ---------- Question rendering ----------
   function renderQuestion(){
+    window.scrollTo(0, 0);
     const q = state.session[state.index];
     tagYear.textContent = q.year + ' 問' + q.qnum;
     tagDomain.textContent = q.domain;
